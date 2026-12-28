@@ -32,4 +32,36 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1075-project-employees-i) |
+## Hash Table
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## String
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Sliding Window
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
