@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1070-product-sales-analysis-iii](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1075-project-employees-i) |
 | [1179-reformat-department-table](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1179-reformat-department-table) |
+| [1193-monthly-transactions-i](https://github.com/HarshithaBH12/Sql-Leeetcode-Submission/tree/master/1193-monthly-transactions-i) |
 ## Hash Table
 |  |
 | ------- |
